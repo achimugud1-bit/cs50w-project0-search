@@ -55,3 +55,9 @@ input[type="submit"] {
 table {
     padding: 2px;
 }
+
+.wide {
+    width: 400px;
+    padding: 6px;
+    box-sizing: border-box;
+}
