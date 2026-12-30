@@ -30,7 +30,8 @@ body {
 
 @media (max-width: 500px) {
     .curve {
-        width: 80;
+        width: 80%;
+        box-sizing: border-box;
     }
 }
 
