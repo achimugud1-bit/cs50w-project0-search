@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.right-bar {
+    text-align: right;
+    margin: 20px;
+}
+
+.right-bar a {
+    margin-left: 20px;
+}
+.center {
+    text-align: center;
+}
+
+.google-center {
+    text-align: center;
+}
+
+.curve {
+    padding: 0 20px;
+    width: 450px;
+    height: 35px;
+    margin: 0 22px;
+    margin-bottom: 20px;
+    border: 1.8px solid black;
+    border-radius: 24px;
+}
+
+@media (max-width: 500px) {
+    .curve {
+        width: 80;
+    }
+}
+
+input[type="submit"] {
+    padding: 6px;
+    border-radius: 24px;
+}
+
+.faint {
+    margin: 0 60px ;
+    color: #4e5059;
+}
+
+.blue {
+    height: 40px;
+    width: 125px;
+    border: 1px solid blue;
+    color: white;
+    background-color: blue;
+}
+
+table {
+    padding: 2px;
+}
